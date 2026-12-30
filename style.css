@@ -99,6 +99,11 @@ a:hover {
   margin-bottom: var(--gap);
 }
 
+/* A menu item set a little apart from the chapters (video) */
+#menu .menu-apart {
+  margin-top: var(--gap);
+}
+
 /* Small faint credit line, pinned to the bottom of the menu */
 #credit {
   margin: auto 0 0;
@@ -350,6 +355,39 @@ a:hover {
   overflow: hidden;
   clip: rect(0 0 0 0);
   white-space: nowrap;
+}
+
+/* Video page: the banner first, then the text, the link and the frames
+   two per row, all the same size */
+#content .video-banner {
+  display: block;
+  width: 100%;
+  margin-bottom: var(--gap);
+}
+
+#content .video-link {
+  margin: var(--gap) 0;
+  font-family: var(--mono);
+  font-size: 1.1em;
+}
+
+#content .video-link a {
+  color: var(--tale);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+#content .video-frames {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 6px;
+}
+
+#content .video-frames img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
 }
 
 /* Long quotations: indented, italic, a bit larger, citation below */
